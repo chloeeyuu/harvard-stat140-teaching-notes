@@ -1,4 +1,4 @@
-# Harvard STAT 140: Design of Experiments — Teaching Notes
+# Harvard STAT 140: Design of Experiments - Teaching Notes
 
 Weekly teaching notes written and taught by **[Chloe Yu](https://www.linkedin.com/in/chloekefanyu/)** as Graduate Teaching Fellow for
 **STAT 140: Design of Experiments** at Harvard University, Spring 2026.
