@@ -1,6 +1,6 @@
 # Harvard STAT 140: Design of Experiments — Teaching Notes
 
-Weekly teaching notes written and taught by **Chloe Yu** as Graduate Teaching Fellow for
+Weekly teaching notes written and taught by **[Chloe Yu](https://www.linkedin.com/in/chloekefanyu/)** as Graduate Teaching Fellow for
 **STAT 140: Design of Experiments** at Harvard University, Spring 2026.
 
 Course instructor: [Marie-Abèle Bind, PhD](https://biostatistics.massgeneral.org/faculty/marie-abele-bind-phd/).
@@ -46,5 +46,5 @@ sections/
 
 ## Credits
 
-- **Teaching notes:** Chloe Yu, Graduate Teaching Fellow, STAT 140 (Spring 2026), Harvard University.
+- **Teaching notes:** [Chloe Yu](https://www.linkedin.com/in/chloekefanyu/), Graduate Teaching Fellow, STAT 140 (Spring 2026), Harvard University.
 - **Course instructor:** [Marie-Abèle Bind, PhD](https://biostatistics.massgeneral.org/faculty/marie-abele-bind-phd/), who designed and taught STAT 140. Thanks to her for the course material these notes are built on.
