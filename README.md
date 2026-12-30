@@ -1,9 +1,12 @@
-# Harvard STAT 140: Design of Experiments — Teaching Fellow Section Notes
+# Harvard STAT 140: Design of Experiments — Teaching Notes
 
-Weekly section notes written and taught by **Chloe Yu** as Graduate Teaching Fellow for
+Weekly teaching notes written and taught by **Chloe Yu** as Graduate Teaching Fellow for
 **STAT 140: Design of Experiments** at Harvard University, Spring 2026.
 
-Each section came with a worksheet built around a running example, worked derivations and
+Course instructor: [Marie-Abèle Bind, PhD](https://biostatistics.massgeneral.org/faculty/marie-abele-bind-phd/).
+The notes follow the structure, notation and content of her lectures for the course.
+
+Each week came with a worksheet built around a running example, worked derivations and
 practice problems. Several sections also have a full solution set. The notes follow the course's
 potential-outcomes approach to causal inference, from randomization tests through
 factorial designs.
@@ -41,6 +44,7 @@ sections/
   Section-NN_YYYY-MM-DD_Solution.pdf    # solutions, where provided
 ```
 
-## Author
+## Credits
 
-Chloe Yu, Graduate Teaching Fellow, STAT 140 (Spring 2026), Harvard University.
+- **Teaching notes:** Chloe Yu, Graduate Teaching Fellow, STAT 140 (Spring 2026), Harvard University.
+- **Course instructor:** [Marie-Abèle Bind, PhD](https://biostatistics.massgeneral.org/faculty/marie-abele-bind-phd/), who designed and taught STAT 140. Thanks to her for the course material these notes are built on.
